@@ -1,0 +1,21 @@
+{
+  "name": "red-dragon",
+  "displayName": "Red Dragon",
+  "description": "VSCode Theme inspired by Monkeytype's theme Red Dragon",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.89.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Red Dragon",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Red Dragon-color-theme.json"
+      }
+    ]
+  }
+}
