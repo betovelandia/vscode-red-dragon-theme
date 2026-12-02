@@ -1,4 +1,6 @@
 .vscode/**
 .vscode-test/**
 .gitignore
+.venv/**
+scripts/**
 vsc-extension-quickstart.md
