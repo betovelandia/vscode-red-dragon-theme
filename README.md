@@ -19,7 +19,7 @@ A dark VS Code color theme inspired by Monkeytype's "Red Dragon" palette — dee
 
 ## Links
 
-- Source: [github.com/AlbertoVelandia/vscode-red-dragon-theme](https://github.com/AlbertoVelandia/vscode-red-dragon-theme)
+- Source: [github.com/betovelandia/vscode-red-dragon-theme](https://github.com/betovelandia/vscode-red-dragon-theme)
 - Issues & feedback are welcome via GitHub Issues.
 
 ## License
