@@ -3,6 +3,25 @@
   "displayName": "Red Dragon",
   "description": "VSCode Theme inspired by Monkeytype's theme Red Dragon",
   "version": "0.0.1",
+  "publisher": "AlbertoVelandia",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AlbertoVelandia/vscode-red-dragon-theme.git"
+  },
+  "keywords": [
+    "theme",
+    "dark theme",
+    "red",
+    "dragon",
+    "monkeytype",
+    "color theme"
+  ],
+  "galleryBanner": {
+    "color": "#0e0506",
+    "theme": "dark"
+  },
   "engines": {
     "vscode": "^1.89.0"
   },
