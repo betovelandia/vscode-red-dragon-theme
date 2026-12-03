@@ -4,3 +4,4 @@
 .venv/**
 scripts/**
 vsc-extension-quickstart.md
+.github/**
