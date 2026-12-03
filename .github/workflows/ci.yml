@@ -16,7 +16,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Type-check scripts
+        run: npm run typecheck
       - name: Check theme and release metadata
-        run: node scripts/check.js
+        run: npm run check
       - name: Package extension (dry run)
         run: npx --yes @vscode/vsce package --out "$RUNNER_TEMP/red-dragon.vsix"

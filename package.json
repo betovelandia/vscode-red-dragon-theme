@@ -36,5 +36,14 @@
         "path": "./themes/Red Dragon-color-theme.json"
       }
     ]
+  },
+  "scripts": {
+    "check": "tsx scripts/check.ts",
+    "typecheck": "tsc -p scripts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
   }
 }
