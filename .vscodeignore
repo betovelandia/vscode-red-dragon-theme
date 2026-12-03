@@ -7,3 +7,6 @@ vsc-extension-quickstart.md
 .github/**
 package-lock.json
 node_modules/**
+RELEASING.md
+CLAUDE.md
+tsconfig.json
