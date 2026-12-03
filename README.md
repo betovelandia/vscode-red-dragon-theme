@@ -1,6 +1,6 @@
 # Red Dragon
 
-A dark VS Code color theme inspired by Monkeytype's "Red Dragon" palette — deep near-black backgrounds with warm gold, fiery red, and cyan accents.
+A dark VS Code color theme inspired by [Monkeytype's](https://monkeytype.com) "Red Dragon" palette — deep near-black backgrounds with warm gold, fiery red, and cyan accents.
 
 ![Red Dragon screenshot](./screenshot.png)
 
