@@ -4,6 +4,10 @@ All notable changes to the "red-dragon" extension will be documented in this fil
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [0.0.5] - 2026-12-03
+
+- New icon: transparent background and a larger dragon that fills the whole canvas
+
 ## [0.0.4] - 2026-12-03
 
 - No theme changes. First release published through the new GitHub Actions workflow.
