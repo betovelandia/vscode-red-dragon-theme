@@ -120,7 +120,7 @@
 		"inputOption.activeBackground": "#ff3a32",
 		"inputOption.activeBorder": "#1A0B0C",
 		"inputOption.activeForeground": "#ffc400",
-		"list.activeSelectionBackground": "#e2a52833",
+		"list.activeSelectionBackground": "#e2a5282c",
 		"list.activeSelectionForeground": "#ffc400",
 		"list.focusBackground": "#000000",
 		"list.focusAndSelectionOutline": "#e2a528",
