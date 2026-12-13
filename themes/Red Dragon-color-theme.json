@@ -181,7 +181,7 @@
 		"tab.hoverForeground": "#ffffff",
 		"tab.inactiveBackground": "#0e0506",
 		"terminal.background": "#0b0405",
-		"terminal.foreground": "#e2a528",
+		"terminal.foreground": "#badeef",
 		"terminal.ansiBrightRed": "#FF3A32",
 		"terminal.ansiRed": "#FF3A32",
 		"terminal.ansiBrightBlue": "#5CC8FF",
