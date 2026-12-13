@@ -4,6 +4,17 @@ All notable changes to the "red-dragon" extension will be documented in this fil
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [0.1.0] - 2026-12-13
+
+- Support the VS Code 1.150 floating-card layout: card borders set to a subtle `#170a0c`, lighter sidebar, darker panel and terminal
+- Pale blue terminal foreground, higher-contrast terminal black, bright black, blue and red, translucent terminal selection
+- Syntax: lighter comments, bright gold keywords, teal types, sky functions, lime strings, coral numbers, red tags, dimmer punctuation and operators
+- Bracket colors and pair guides in palette colors instead of VS Code's purple defaults
+- Colors for links, peek view, notifications, info and warning markers, extension buttons and other keys that used VS Code defaults
+- Translucent minimap highlights and a gold minimap slider (was purple)
+- Remove GitLens color overrides
+- New preview screenshot
+
 ## [0.0.5] - 2026-12-03
 
 - New icon: transparent background and a larger dragon that fills the whole canvas
